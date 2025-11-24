@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecting AI Implementations | AI Capability Builder</title>
+    <link rel="stylesheet" href="landing_page.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&family=Fira+Code&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background Animation -->
+    <div class="background-mesh">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="navbar">
+        <div class="container">
+            <nav>
+                <div class="logo">AI Capability Builder</div>
+                <a href="#book" class="btn btn-glass">Book Strategy Sprint</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Architecting <br><span class="gradient-text">AI Implementations</span></h1>
+                <p>The universal framework for Enterprise AI adoption. Move beyond the "Pilot Trap" and engineer real
+                    business value with the <strong>Microsoft 365 Implementation Framework</strong>.</p>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="#demo" class="btn btn-primary"><span>Try the Scenario Generator</span></a>
+                    <a href="#framework" class="btn btn-glass">Explore the Framework</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2>The Governance Gap</h2>
+                <p style="color: var(--text-secondary); font-size: 1.2rem;">Why 90% of AI projects fail to deliver ROI.
+                </p>
+            </div>
+            <div class="card-grid">
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-server"></i></div>
+                    <h3>10% Technology</h3>
+                    <p style="color: var(--text-secondary);">Deploying the tool is the easy part. Configuration does not
+                        equal adoption.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>90% Behaviour</h3>
+                    <p style="color: var(--text-secondary);">Success depends on changing deep-seated human habits and
+                        workflows.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-ban"></i></div>
+                    <h3>0% ROI</h3>
+                    <p style="color: var(--text-secondary);">Without a governance framework, you get "Shadow AI" and
+                        data risks, not value.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vertex AI Demo Section -->
+    <section id="demo" class="ai-demo-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <span
+                    style="color: var(--accent-primary); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Powered
+                    by Vertex AI</span>
+                <h2>Scenario Generator</h2>
+                <p style="color: var(--text-secondary);">Experience how we engineer high-value use cases. Enter a role,
+                    and watch the framework generate a "Gold Standard" scenario.</p>
+            </div>
+
+            <div class="demo-interface">
+                <div class="input-panel">
+                    <h3>Input Parameters</h3>
+                    <form id="scenarioForm">
+                        <div class="input-group">
+                            <label>Target Role</label>
+                            <input type="text" id="roleInput" class="input-field"
+                                placeholder="e.g. Field Sales Representative" value="Field Sales Representative">
+                        </div>
+                        <div class="input-group">
+                            <label>Business Challenge</label>
+                            <textarea id="challengeInput" class="input-field" rows="4"
+                                placeholder="Describe the pain point...">Spending too much time writing follow-up emails after client meetings.</textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;"><span>Generate
+                                Scenario</span></button>
+                    </form>
+                </div>
+                <div class="output-panel" id="outputPanel">
+                    <div id="outputText" class="loading-cursor"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section (The 4 Pillars) -->
+    <section id="framework" class="framework-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2>The Universal Blueprint</h2>
+                <p style="color: var(--text-secondary);">Tools change. Principles don't. Master the 4 Pillars of AI
+                    Adoption.</p>
+            </div>
+            <div class="card-grid">
+                <!-- Pillar 1 -->
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-chess"></i></div>
+                    <h3>Getting Ready</h3>
+                    <p style="color: var(--text-secondary);">Establish the "AI Council" and define the "Why". Move from
+                        technical readiness to cultural readiness.</p>
+                </div>
+                <!-- Pillar 2 -->
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+                    <h3>Onboarding & Engaging</h3>
+                    <p style="color: var(--text-secondary);">Build a "Champions Network" that scales adoption
+                        organically through peer-to-peer coaching.</p>
+                </div>
+                <!-- Pillar 3 -->
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Delivering Impact</h3>
+                    <p style="color: var(--text-secondary);">Engineer value using the <strong>MOCA Framework</strong>.
+                        Measure ROI with hard metrics, not just sentiment.</p>
+                </div>
+                <!-- Pillar 4 -->
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Extending & Optimising</h3>
+                    <p style="color: var(--text-secondary);">Go beyond "Out of the Box". Build custom Agents and
+                        integrate with Line-of-Business data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Magnet / CTA -->
+    <section id="book" class="cta-section" style="text-align: center;">
+        <div class="container">
+            <div class="glass-card" style="max-width: 900px; margin: 0 auto; padding: 5rem;">
+                <h2>Ready to Architect Your AI Future?</h2>
+                <p style="margin-bottom: 3rem; color: var(--text-secondary); font-size: 1.2rem;">Join the "Architecting
+                    Copilot Implementations" Strategy Sprint. Walk away with a defined AI Charter, a prioritised
+                    Scenario Library, and a 90-Day Rollout Roadmap.</p>
+
+                <div style="margin-bottom: 3rem;">
+                    <a href="#" class="btn btn-primary"><span>Book Your Strategy Session</span></a>
+                </div>
+
+                <p style="font-size: 0.9rem; color: var(--text-secondary);">Not ready to commit? <a href="#"
+                        style="color: var(--accent-primary);">Download the Free Readiness Checklist</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <i class="fa-solid fa-robot" style="color: var(--accent-primary);"></i>
+                <h4>AI Architect Assistant</h4>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">Hello! I am trained on the Microsoft Implementation Framework. Ask me how to
+                    build an AI Council or define a scenario.</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" class="chat-input" placeholder="Ask a question...">
+                <button id="chatSend" class="chat-send"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chat-toggle" id="chatToggle">
+            <i class="fa-solid fa-message"></i>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AI Capability Builder. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="landing_page.js"></script>
+</body>
+
+</html>

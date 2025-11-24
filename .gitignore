@@ -1,0 +1,12 @@
+# Ignore raw transcripts
+*.vtt
+*.srt
+
+# Ignore python scripts
+*.py
+
+# Ignore system files
+.DS_Store
+
+# Ignore large analysis files (optional, keeping for now if user wants them)
+# transcript_analysis.md
